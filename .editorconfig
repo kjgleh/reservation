@@ -1,0 +1,17 @@
+root = true
+
+[*.{kt,kts}]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+insert_final_newline = true
+max_line_length = 120
+tab_width = 4
+
+# TODO 아래 룰 비활성화가 정상동작하는지 확인이 필요함
+disabled_rules = no-wildcard-imports, import-ordering, comment-spacing
+# disabled_rules가 안될 경우 개별 룰 비활성화를 해봄. 역시 정상동작하는지 확인이 필요함
+ktlint_standard_no-wildcard-imports = disabled
+ktlint_standard_import-ordering = disabled
+ktlint_standard_comment-spacing = disabled
